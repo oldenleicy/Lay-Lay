@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var laylay: Node2D = $LayLay
+@onready var laylay: LayLay = $LayLay
 @onready var ball: Node2D = $Ball
 @onready var hoop_target: Marker2D = $HoopTarget
 @onready var ball_home: Marker2D = $BallHome

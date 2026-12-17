@@ -28,10 +28,10 @@ func _detect_plugin() -> void:
 		use_plugin = plugin != null
 		return
 	# Some setups may use a different name
-	for name in ["GodotVosk", "Vosk", "LayLayVoice"]:
-		if Engine.has_singleton(name):
-			plugin = Engine.get_singleton(name)
-			plugin_name = name
+	for n in ["GodotVosk", "Vosk", "LayLayVoice"]:
+		if Engine.has_singleton(n):
+			plugin = Engine.get_singleton(n)
+			plugin_name = n
 			use_plugin = true
 			return
 

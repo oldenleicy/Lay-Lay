@@ -26,23 +26,20 @@ Jogo 2D com a **Lay Lay** (avatar estilo série), comandos de voz **offline** (P
 - `Lay Lay, pula` (desbloqueia na missão 1)
 - `Lay Lay, pega a bola` (desbloqueia na missão 2)
 - `Lay Lay, dança` (desbloqueia na missão 3)
-- `Lay Lay, faz um dunk` (desbloqueia na missão 4 / objetivo da missão 4)
+- `Lay Lay, faz um dunk` (desbloqueia na missão 3; objetivo da missão 4)
 - `Lay Lay, vai pra quadra` / `Lay Lay, volta pro quarto` (desbloqueia após missão 4)
 
 Também funciona digitar no campo de texto (útil para testes no PC).
 
-## Colocar as ilustrações da Lay Lay (suas)
+## Visual da Lay Lay
 
-Coloque seus arquivos em:
+O jogo já vem com a Lay Lay em **arte vetorial (SVG)** inspirada nas fotos de referência:
 
-- `assets/characters/laylay/`
+- `assets/characters/laylay/laylay_idle.svg` — pose parada (jaqueta amarela, mangas de onça, calça preta, polainas vermelhas e tênis de onça)
+- `assets/characters/laylay/laylay_dynamic.svg` — pose dinâmica (usada ao pular, dançar, andar e fazer a enterrada)
+- `assets/characters/laylay/laylay_portrait.svg` — busto com jaqueta rosa e brincos rosas (também é o ícone do app em `icon.svg`)
 
-O projeto usa por padrão:
-- `assets/characters/laylay/placeholder_avatar.svg` (placeholder)
-
-Para usar sua arte:
-- substitua `placeholder_avatar.svg` pela sua imagem (pode manter o nome), **ou**
-- coloque `laylay.png` e ajuste a textura na cena `actors/LayLay.tscn`.
+Para trocar pelas suas imagens originais, substitua os arquivos em `assets/characters/laylay/` (veja `assets/characters/laylay/README.md`).
 
 Dica: para mais profundidade 2D, use PNG com fundo transparente e/ou separe em camadas (corpo, cabelo, braço).
 

@@ -1,6 +1,10 @@
 extends Node2D
+class_name LayLay
 
 signal action_finished(action: String)
+
+const TEX_IDLE := preload("res://assets/characters/laylay/laylay_idle.svg")
+const TEX_DYNAMIC := preload("res://assets/characters/laylay/laylay_dynamic.svg")
 
 @onready var anim: AnimationPlayer = $AnimationPlayer
 @onready var sprite: Sprite2D = $Sprite
@@ -36,7 +40,16 @@ func play_action(action_name: String) -> void:
 		_:
 			play_idle()
 
+func set_pose(pose: String) -> void:
+	if sprite == null:
+		return
+	if pose == "dynamic":
+		sprite.texture = TEX_DYNAMIC
+	else:
+		sprite.texture = TEX_IDLE
+
 func play_idle() -> void:
+	set_pose("idle")
 	if anim and anim.has_animation("idle"):
 		anim.play("idle")
 	else:
@@ -65,6 +78,7 @@ func do_jump() -> void:
 	if is_busy:
 		return
 	is_busy = true
+	set_pose("dynamic")
 	var start_y := position.y
 	var t := create_tween()
 	t.tween_property(self, "position:y", start_y - 120, 0.25).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
@@ -81,6 +95,7 @@ func do_dance() -> void:
 	if is_busy:
 		return
 	is_busy = true
+	set_pose("dynamic")
 	var t := create_tween()
 	for i in range(4):
 		var dir := -1.0 if i % 2 == 0 else 1.0
@@ -94,6 +109,7 @@ func do_dance() -> void:
 	action_finished.emit("dance")
 
 func walk_to(target_global_x: float, duration: float = 0.8) -> void:
+	set_pose("dynamic")
 	var t := create_tween()
 	t.tween_property(self, "global_position:x", target_global_x, duration).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	# little bob
@@ -104,6 +120,7 @@ func walk_to(target_global_x: float, duration: float = 0.8) -> void:
 	await t.finished
 	bob.kill()
 	sprite.position.y = 0
+	set_pose("idle")
 	base_position = global_position
 
 func pick_up_ball(ball: Node2D) -> void:
@@ -118,6 +135,7 @@ func do_dunk(ball: Node2D, hoop_target: Vector2) -> void:
 	if is_busy:
 		return
 	is_busy = true
+	set_pose("dynamic")
 	# move to hoop
 	var start := global_position
 	await walk_to(hoop_target.x - 70, 0.7)

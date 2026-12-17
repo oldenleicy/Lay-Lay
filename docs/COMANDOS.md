@@ -10,7 +10,8 @@ Todos os comandos devem começar com **"Lay Lay"** (o jogo também aceita varia�
 - **Lay Lay, pega a bola** → anda até a bola e pega
 - **Lay Lay, dança** → faz uma dança
 - **Lay Lay, faz um dunk** / **enterra** → vai até a cesta e faz enterrada
-- **Lay Lay, vai pra quadra** → troca para o cenário Quadra (após desbloquear)
+  (os dois são desbloqueados juntos na missão 3)
+- **Lay Lay, vai pra quadra** → troca para o cenário Quadra (desbloqueado ao completar a missão 4)
 - **Lay Lay, volta pro quarto** → troca para o cenário Quarto
 
 ## Exemplos de frases naturais

@@ -8,7 +8,9 @@
       "event": "greet",
       "target": 1,
       "reward": {
-        "unlock_commands": ["jump"],
+        "unlock_commands": [
+          "jump"
+        ],
         "message": "Você desbloqueou o comando: \"Lay Lay, pula\"!"
       }
     },
@@ -20,7 +22,9 @@
       "event": "jump",
       "target": 3,
       "reward": {
-        "unlock_commands": ["pick_ball"],
+        "unlock_commands": [
+          "pick_ball"
+        ],
         "message": "Você desbloqueou o comando: \"Lay Lay, pega a bola\"!"
       }
     },
@@ -32,8 +36,11 @@
       "event": "pick_ball",
       "target": 1,
       "reward": {
-        "unlock_commands": ["dance"],
-        "message": "Você desbloqueou o comando: \"Lay Lay, dança\"!"
+        "unlock_commands": [
+          "dance",
+          "dunk"
+        ],
+        "message": "Você desbloqueou os comandos: \"Lay Lay, dança\" e \"Lay Lay, faz um dunk\"!"
       }
     },
     {
@@ -44,21 +51,14 @@
       "event": "dunk",
       "target": 1,
       "reward": {
-        "unlock_commands": ["go_court", "go_bedroom"],
-        "unlock_scenes": ["court"],
+        "unlock_commands": [
+          "go_court",
+          "go_bedroom"
+        ],
+        "unlock_scenes": [
+          "court"
+        ],
         "message": "Você desbloqueou a quadra de basquete e os comandos de trocar de cenário!"
-      }
-    },
-    {
-      "id": "m5_freeplay",
-      "title": "Jogo livre",
-      "description": "Explore! Tente todos os comandos e cenários.",
-      "type": "event_count",
-      "event": "freeplay",
-      "target": 999,
-      "reward": {
-        "unlock_commands": [],
-        "message": "Você completou tudo! Continue brincando com a Lay Lay."
       }
     }
   ]
