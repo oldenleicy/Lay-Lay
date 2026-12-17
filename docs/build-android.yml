@@ -25,12 +25,15 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android packages
+      - name: Install Android SDK packages
         run: |
-          sdkmanager --install "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+          set -euo pipefail
+          echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
+          SDKMANAGER="$(command -v sdkmanager || find "$ANDROID_SDK_ROOT/cmdline-tools" -name sdkmanager -type f | head -1)"
+          echo "sdkmanager: $SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          yes | "$SDKMANAGER" --install "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+          ls "$ANDROID_SDK_ROOT/platforms" "$ANDROID_SDK_ROOT/build-tools"
 
       - name: Install Godot + Export Templates
         run: |
@@ -39,12 +42,12 @@ jobs:
           mkdir -p "$HOME/godot" "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.${GODOT_STATUS}"
           cd "$HOME/godot"
           wget -q "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_STATUS}/${GODOT_BASE}_linux.x86_64.zip" -O godot.zip
-          unzip -q godot.zip
+          unzip -q -o godot.zip
           chmod +x "${GODOT_BASE}_linux.x86_64"
           sudo mv "${GODOT_BASE}_linux.x86_64" /usr/local/bin/godot
 
           wget -q "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_STATUS}/${GODOT_BASE}_export_templates.tpz" -O templates.tpz
-          unzip -q templates.tpz
+          unzip -q -o templates.tpz
           cp templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.${GODOT_STATUS}/"
           ls -la "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.${GODOT_STATUS}/"
 
@@ -54,8 +57,7 @@ jobs:
           mkdir -p assets/vosk-model
           cd /tmp
           wget -q "https://alphacephei.com/vosk/models/vosk-model-small-pt-0.3.zip" -O vosk-pt.zip
-          unzip -q vosk-pt.zip
-          # normalize folder name to assets/vosk-model/pt
+          unzip -q -o vosk-pt.zip
           rm -rf "$GITHUB_WORKSPACE/assets/vosk-model/pt"
           mv vosk-model-small-pt-0.3 "$GITHUB_WORKSPACE/assets/vosk-model/pt"
           echo "Modelo Vosk PT instalado em assets/vosk-model/pt"
@@ -64,7 +66,6 @@ jobs:
       - name: Create debug keystore
         run: |
           set -euo pipefail
-          mkdir -p android/build
           if [ ! -f "$HOME/debug.keystore" ]; then
             keytool -genkeypair -v \
               -keystore "$HOME/debug.keystore" \
@@ -90,14 +91,17 @@ jobs:
           TRES
           echo "Editor settings configured"
 
+      - name: Import project
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          godot --headless --import
+
       - name: Export debug APK
         run: |
           set -euo pipefail
           cd "$GITHUB_WORKSPACE"
           mkdir -p build
-          # Import project once (generates .godot cache)
-          godot --headless --import --quit || true
-          # Export
           godot --headless --verbose --export-debug "${EXPORT_PRESET}" "build/${APK_NAME}"
           ls -lh build/
 
