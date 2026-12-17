@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd6ef"/>
+      <stop offset="100%" stop-color="#f7b7df"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#wall)"/>
+  <!-- window light -->
+  <rect x="860" y="90" width="260" height="220" rx="10" fill="#d9f3ff" stroke="#fff" stroke-width="10"/>
+  <line x1="990" y1="90" x2="990" y2="310" stroke="#fff" stroke-width="8"/>
+  <line x1="860" y1="200" x2="1120" y2="200" stroke="#fff" stroke-width="8"/>
+  <!-- posters -->
+  <rect x="120" y="110" width="150" height="180" rx="8" fill="#fff3a6" stroke="#ff8ad4" stroke-width="6"/>
+  <text x="195" y="210" font-family="Arial" font-size="28" font-weight="bold" fill="#ff4fb3" text-anchor="middle">MUSIC</text>
+  <rect x="320" y="140" width="120" height="120" rx="8" fill="#c9f7ff" stroke="#7a5cff" stroke-width="6"/>
+  <text x="380" y="210" font-family="Arial" font-size="24" font-weight="bold" fill="#7a5cff" text-anchor="middle">STAR</text>
+  <!-- floor -->
+  <rect x="0" y="520" width="1280" height="200" fill="#c79a7a"/>
+  <rect x="0" y="500" width="1280" height="30" fill="#b88867"/>
+</svg>

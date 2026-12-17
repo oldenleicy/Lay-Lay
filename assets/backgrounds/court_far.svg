@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fd3ff"/>
+      <stop offset="100%" stop-color="#dff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <!-- clouds -->
+  <ellipse cx="200" cy="120" rx="90" ry="35" fill="#fff" opacity="0.9"/>
+  <ellipse cx="270" cy="120" rx="70" ry="30" fill="#fff" opacity="0.9"/>
+  <ellipse cx="900" cy="150" rx="100" ry="38" fill="#fff" opacity="0.9"/>
+  <ellipse cx="980" cy="150" rx="70" ry="30" fill="#fff" opacity="0.9"/>
+  <!-- fence -->
+  <rect x="0" y="220" width="1280" height="180" fill="#b0d8ff" opacity="0.35"/>
+  <g stroke="#cfe8ff" stroke-width="2">
+    <line x1="0" y1="220" x2="1280" y2="220"/>
+    <line x1="0" y1="400" x2="1280" y2="400"/>
+  </g>
+  <!-- floor -->
+  <rect x="0" y="420" width="1280" height="300" fill="#d89a63"/>
+  <rect x="0" y="400" width="1280" height="30" fill="#c98852"/>
+  <!-- court lines -->
+  <line x1="640" y1="420" x2="640" y2="720" stroke="#fff6e8" stroke-width="6"/>
+  <ellipse cx="640" cy="570" rx="120" ry="70" fill="none" stroke="#fff6e8" stroke-width="6"/>
+  <rect x="930" y="420" width="280" height="220" fill="none" stroke="#fff6e8" stroke-width="6"/>
+  <path d="M930 530 A120 120 0 0 0 930 720" fill="none" stroke="#fff6e8" stroke-width="6"/>
+</svg>

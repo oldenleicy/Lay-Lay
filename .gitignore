@@ -1,0 +1,20 @@
+# Godot 4
+.godot/
+.import/
+*.import
+export/
+build/
+android/build/
+*.translation
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Models (downloaded in CI)
+assets/vosk-model/
+models/

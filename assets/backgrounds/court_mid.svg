@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <!-- bench -->
+  <rect x="80" y="430" width="220" height="20" rx="4" fill="#7a4a2f"/>
+  <rect x="100" y="450" width="18" height="80" rx="3" fill="#5d3924"/>
+  <rect x="260" y="450" width="18" height="80" rx="3" fill="#5d3924"/>
+  <!-- distant hoop post shadow/base -->
+  <rect x="1110" y="280" width="20" height="260" rx="4" fill="#888"/>
+</svg>

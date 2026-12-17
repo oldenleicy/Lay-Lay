@@ -1,0 +1,163 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/UI.gd" id="1_script"]
+
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1_script")
+
+[node name="HUD" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopPanel" type="PanelContainer" parent="HUD"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = -16.0
+offset_bottom = 150.0
+grow_horizontal = 2
+
+[node name="Margin" type="MarginContainer" parent="HUD/TopPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="HUD/TopPanel/Margin"]
+layout_mode = 2
+
+[node name="SceneLabel" type="Label" parent="HUD/TopPanel/Margin/VBox"]
+layout_mode = 2
+text = "Cenário: Quarto"
+
+[node name="MissionLabel" type="Label" parent="HUD/TopPanel/Margin/VBox"]
+layout_mode = 2
+text = "Missão:"
+
+[node name="MissionDescLabel" type="Label" parent="HUD/TopPanel/Margin/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+text = "Descrição da missão"
+
+[node name="StatusLabel" type="Label" parent="HUD/TopPanel/Margin/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+text = "Status"
+
+[node name="SceneButtons" type="HBoxContainer" parent="HUD/TopPanel/Margin/VBox"]
+layout_mode = 2
+
+[node name="BedroomButton" type="Button" parent="HUD/TopPanel/Margin/VBox/SceneButtons"]
+layout_mode = 2
+text = "Quarto"
+
+[node name="CourtButton" type="Button" parent="HUD/TopPanel/Margin/VBox/SceneButtons"]
+layout_mode = 2
+text = "Quadra"
+
+[node name="SpeechPanel" type="PanelContainer" parent="HUD"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -260.0
+offset_top = 160.0
+offset_right = 260.0
+offset_bottom = 220.0
+grow_horizontal = 2
+
+[node name="Margin" type="MarginContainer" parent="HUD/SpeechPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="SpeechLabel" type="Label" parent="HUD/SpeechPanel/Margin"]
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+text = "Lay Lay: ..."
+
+[node name="LogPanel" type="PanelContainer" parent="HUD"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 170.0
+offset_right = 360.0
+offset_bottom = -140.0
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="HUD/LogPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="HUD/LogPanel/Margin"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LogTitle" type="Label" parent="HUD/LogPanel/Margin/VBox"]
+layout_mode = 2
+text = "Log / Voz"
+
+[node name="LogText" type="RichTextLabel" parent="HUD/LogPanel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+fit_content = false
+scroll_following = true
+text = ""
+
+[node name="BottomPanel" type="PanelContainer" parent="HUD"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -120.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Margin" type="MarginContainer" parent="HUD/BottomPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="HUD/BottomPanel/Margin"]
+layout_mode = 2
+
+[node name="HeardLabel" type="Label" parent="HUD/BottomPanel/Margin/VBox"]
+layout_mode = 2
+text = "Ouvi: (nada ainda)"
+
+[node name="HBox" type="HBoxContainer" parent="HUD/BottomPanel/Margin/VBox"]
+layout_mode = 2
+
+[node name="InputLine" type="LineEdit" parent="HUD/BottomPanel/Margin/VBox/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Digite um comando (ex: Lay Lay, oi)"
+
+[node name="SendButton" type="Button" parent="HUD/BottomPanel/Margin/VBox/HBox"]
+layout_mode = 2
+text = "Enviar"
+
+[node name="MicButton" type="Button" parent="HUD/BottomPanel/Margin/VBox/HBox"]
+layout_mode = 2
+text = "Falar"

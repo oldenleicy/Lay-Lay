@@ -1,0 +1,53 @@
+{
+  "greeting": [
+    "Oi! Eu sou a Lay Lay! Vamos brincar?",
+    "E aí! Tô pronta pra arrasar hoje!",
+    "Oi, amigo! O que a gente vai fazer agora?"
+  ],
+  "jump": [
+    "Olha esse pulo!",
+    "Uhuu! Eu adoro pular!",
+    "Lay Lay no ar!"
+  ],
+  "dance": [
+    "Essa é a minha dança!",
+    "Olha esse passo!",
+    "Eu nasci pra dançar!"
+  ],
+  "pick_ball": [
+    "Peguei a bola!",
+    "Bora jogar basquete!",
+    "A bola tá comigo!"
+  ],
+  "dunk": [
+    "DUNK! Enterrada da Lay Lay!",
+    "Cesta! Ninguém me para!",
+    "Boom! Que enterrada!"
+  ],
+  "go_court": [
+    "Bora pra quadra!",
+    "Quadra de basquete, aí vou eu!"
+  ],
+  "go_bedroom": [
+    "Vamos voltar pro meu quarto!",
+    "De volta ao quarto!"
+  ],
+  "unknown": [
+    "Hmm, não entendi. Tenta falar: Lay Lay, pula!",
+    "Não peguei esse comando. Tenta de novo!",
+    "Eu ainda não sei fazer isso. Vamos desbloquear juntos?"
+  ],
+  "locked": [
+    "Esse comando ainda está bloqueado. Complete a missão para liberar!",
+    "Ops! Você ainda não desbloqueou essa ação.",
+    "Quase! Faz a missão primeiro e eu faço isso pra você."
+  ],
+  "no_ball": [
+    "Cadê a bola? Eu preciso pegar a bola primeiro!",
+    "Não tô vendo a bola por aqui."
+  ],
+  "mission_complete": [
+    "Missão completa! Você arrasou!",
+    "Boa! Nova missão desbloqueada!"
+  ]
+}

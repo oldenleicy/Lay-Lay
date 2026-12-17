@@ -1,0 +1,65 @@
+{
+  "missions": [
+    {
+      "id": "m1_greet",
+      "title": "Diga oi para a Lay Lay",
+      "description": "Fale \"Lay Lay, oi\" para cumprimentar.",
+      "type": "event_count",
+      "event": "greet",
+      "target": 1,
+      "reward": {
+        "unlock_commands": ["jump"],
+        "message": "Você desbloqueou o comando: \"Lay Lay, pula\"!"
+      }
+    },
+    {
+      "id": "m2_jump",
+      "title": "Hora de pular",
+      "description": "Faça a Lay Lay pular 3 vezes.",
+      "type": "event_count",
+      "event": "jump",
+      "target": 3,
+      "reward": {
+        "unlock_commands": ["pick_ball"],
+        "message": "Você desbloqueou o comando: \"Lay Lay, pega a bola\"!"
+      }
+    },
+    {
+      "id": "m3_ball",
+      "title": "Pega a bola!",
+      "description": "Faça a Lay Lay pegar a bola 1 vez.",
+      "type": "event_count",
+      "event": "pick_ball",
+      "target": 1,
+      "reward": {
+        "unlock_commands": ["dance"],
+        "message": "Você desbloqueou o comando: \"Lay Lay, dança\"!"
+      }
+    },
+    {
+      "id": "m4_dunk",
+      "title": "Enterrada!",
+      "description": "Faça a Lay Lay dar um dunk.",
+      "type": "event_count",
+      "event": "dunk",
+      "target": 1,
+      "reward": {
+        "unlock_commands": ["go_court", "go_bedroom"],
+        "unlock_scenes": ["court"],
+        "message": "Você desbloqueou a quadra de basquete e os comandos de trocar de cenário!"
+      }
+    },
+    {
+      "id": "m5_freeplay",
+      "title": "Jogo livre",
+      "description": "Explore! Tente todos os comandos e cenários.",
+      "type": "event_count",
+      "event": "freeplay",
+      "target": 999,
+      "reward": {
+        "unlock_commands": [],
+        "message": "Você completou tudo! Continue brincando com a Lay Lay."
+      }
+    }
+  ]
+}
