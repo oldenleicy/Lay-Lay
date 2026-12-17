@@ -2,7 +2,13 @@
 
 Jogo 2D com a **Lay Lay** (avatar estilo série), comandos de voz **offline** (PT-BR), missões e desbloqueio de cenários.
 
-> Uso pessoal. As artes da Lay Lay da série **não** estão incluídas no repositório — você adiciona as suas na pasta de assets.
+## 📲 Baixar o APK (Android)
+
+👉 **[Clique aqui para baixar o LayLay-android.apk](https://github.com/oldenleicy/Lay-Lay/releases/download/v1.0.0/LayLay-android.apk)**
+
+Instale no celular Android (arm64, Android 5.0+). Se pedir, permita "Instalar apps desconhecidos".
+
+> Uso pessoal. As artes vetoriais da Lay Lay foram feitas para este projeto, inspiradas nas fotos de referência.
 
 ## O que já vem pronto
 
